@@ -10,7 +10,7 @@ body{
     min-height: 100px;
 }
 nav{
-    position: fixed ;
+    position: sticky;
     z-index: 1000;
     background: rgba(10, 10, 10, 0.85);
     backdrop-filter: blur(12px);
